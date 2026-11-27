@@ -1,0 +1,16 @@
+yontem,tur,tespit,toplam
+A,aileron,2,7
+A,elevator,2,2
+A,motor,2,23
+A,rudder,3,3
+A,rudder+aileron,1,1
+B,aileron,0,7
+B,elevator,1,2
+B,motor,23,23
+B,rudder,3,3
+B,rudder+aileron,0,1
+A+B,aileron,2,7
+A+B,elevator,2,2
+A+B,motor,23,23
+A+B,rudder,3,3
+A+B,rudder+aileron,1,1

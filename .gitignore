@@ -1,0 +1,7 @@
+# Veri depoya eklenmez (boyut ve lisans); scripts/alfa_indir.sh ile indirilir
+data/
+# Python ara dosyaları
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
