@@ -1,0 +1,13 @@
+senaryo,durum,tur,alt_setler,n
+"acce|motor|2,1,0.5,1,10;2,10,0.8,10,0;2,6,123450,1,0.85,1,1,1|1,0.85,1,1,1",acce,motor,HIL+Real+SIL,3
+"circling|gps|2,1,0.5,1,15;2,4,4,0,0;2,11,15,3,0,40,-15,15;2,6,123456,4,5,5,1.02|4,5,5,1.02",circling,gps,HIL+Real+SIL,3
+"circling|motor|2,1,0.5,1,15;2,4,4,0,0;2,11,15,4,0,40,-15,15;2,6,123450,1,0.8,1,1,1|1,0.8,1,1,1",circling,motor,HIL+Real+SIL,3
+"hover|accelerometer|2,1,0.5,1,10;2,6,123452,4,1.05,1.05,1.05|4,1.05,1.05,1.05",hover,accelerometer,HIL+Real+SIL,3
+"hover|barometer|2,1,0.5,1,10;2,6,123454,3,0,20|3,0,20",hover,barometer,HIL+Real+SIL,3
+"hover|barometer|2,1,0.5,1,10;2,6,123454,4,1.05|4,1.05",hover,barometer,HIL+Real+SIL,3
+"hover|gps|2,1,0.5,1,10;2,6,123456,4,15,0,1|4,15,0,1",hover,gps,HIL+Real+SIL,3
+"hover|gyroscope|2,1,0.5,1,10;2,6,123453,4,1.1,1.1,1.1|4,1.1,1.1,1.1",hover,gyroscope,HIL+Real+SIL,3
+"hover|magnetometer|2,1,0.5,1,10;2,6,123455,4,1.05,1.05,1.05|4,1.05,1.05,1.05",hover,magnetometer,HIL+Real+SIL,3
+"hover|motor|2,1,0.5,1,10;2,6,123450,1,0.8,0.8,1,1|1,0.8,0.8,1,1",hover,motor,HIL+Real+SIL,3
+"velocity|motor|2,1,0.5,1,10;2,4,5,0,0;2,6,123450,1,0.9,1,1,1|1,0.9,1,1,1",velocity,motor,HIL+Real+SIL,3
+"waypoint|motor|2,1,0.5,1,15;2,4,1.6,0,0;2,9,2,50,0,15,0,2,50,-30,15,-90,2,10,-30,15,180,2,10,0,15,90;2,6,123450,1,0.8,1,1,1|1,0.8,1,1,1",waypoint,motor,HIL+Real+SIL,3

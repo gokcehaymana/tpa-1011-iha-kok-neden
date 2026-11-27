@@ -81,15 +81,18 @@ class KomutTakip:
 class RidgeTahmin:
     """B yöntemi: son 10 adımdan bir sonraki adımı tahmin eden doğrusal model (Ridge)."""
 
+    def __init__(self, kanallar=OLCULEN):
+        self.kanallar = kanallar                                         # tahmin edilecek kanallar (ALFA için OLCULEN)
+
     def _xy(self, d):
-        z = (d[OLCULEN].values - self.mu) / self.sd                     # standartlaştırma
+        z = (d[self.kanallar].values - self.mu) / self.sd               # standartlaştırma
         X = np.column_stack([z[GECMIS - j - 1: len(z) - j - 1] for j in range(GECMIS)])
         return X, z[GECMIS:]
 
     def fit(self, egitim):
         n = pd.concat(egitim)
-        self.mu = n[OLCULEN].mean().values
-        self.sd = n[OLCULEN].std().values + 1e-9
+        self.mu = n[self.kanallar].mean().values
+        self.sd = n[self.kanallar].std().values + 1e-9
         X, Y = zip(*[self._xy(e) for e in egitim])
         X, Y = np.vstack(X), np.vstack(Y)
         ok = ~np.isnan(X).any(1) & ~np.isnan(Y).any(1)                  # eksik değerli satırları at

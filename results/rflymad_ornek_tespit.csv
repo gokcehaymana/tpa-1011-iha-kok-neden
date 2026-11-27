@@ -1,0 +1,145 @@
+kural,alt_set,tur,vaka,tespit,gecikme_s,ya,normal_s
+maskesiz,SIL,motor,TestCase_1_1400000000,True,1.0,0,34.0
+sabit 20 s,SIL,motor,TestCase_1_1400000000,True,1.0,0,34.0
+mod: OFFBOARD + 0 s,SIL,motor,TestCase_1_1400000000,True,1.0,0,34.0
+mod: OFFBOARD + 5 s,SIL,motor,TestCase_1_1400000000,True,1.0,0,34.0
+maskesiz,SIL,gps,TestCase_12_1306000011,True,14.6,0,70.8
+sabit 20 s,SIL,gps,TestCase_12_1306000011,True,14.6,0,70.8
+mod: OFFBOARD + 0 s,SIL,gps,TestCase_12_1306000011,True,14.6,0,70.8
+mod: OFFBOARD + 5 s,SIL,gps,TestCase_12_1306000011,True,14.6,0,70.8
+maskesiz,SIL,accelerometer,TestCase_4_1002000003,True,30.2,0,36.2
+sabit 20 s,SIL,accelerometer,TestCase_4_1002000003,True,30.2,0,36.2
+mod: OFFBOARD + 0 s,SIL,accelerometer,TestCase_4_1002000003,True,30.2,0,36.2
+mod: OFFBOARD + 5 s,SIL,accelerometer,TestCase_4_1002000003,True,30.2,0,36.2
+maskesiz,SIL,barometer,TestCase_6_1004000005,True,0.4,0,36.2
+sabit 20 s,SIL,barometer,TestCase_6_1004000005,True,0.4,0,36.2
+mod: OFFBOARD + 0 s,SIL,barometer,TestCase_6_1004000005,True,0.4,0,36.2
+mod: OFFBOARD + 5 s,SIL,barometer,TestCase_6_1004000005,True,0.4,0,36.2
+maskesiz,SIL,gyroscope,TestCase_5_1003000004,True,30.2,0,36.2
+sabit 20 s,SIL,gyroscope,TestCase_5_1003000004,True,30.2,0,36.2
+mod: OFFBOARD + 0 s,SIL,gyroscope,TestCase_5_1003000004,True,30.2,0,36.2
+mod: OFFBOARD + 5 s,SIL,gyroscope,TestCase_5_1003000004,True,30.2,0,36.2
+maskesiz,SIL,magnetometer,TestCase_8_1005000007,True,30.4,0,36.4
+sabit 20 s,SIL,magnetometer,TestCase_8_1005000007,True,30.4,0,36.4
+mod: OFFBOARD + 0 s,SIL,magnetometer,TestCase_8_1005000007,True,30.4,0,36.4
+mod: OFFBOARD + 5 s,SIL,magnetometer,TestCase_8_1005000007,True,30.4,0,36.4
+maskesiz,SIL,motor,TestCase_3_1000000002,True,0.6,0,35.8
+sabit 20 s,SIL,motor,TestCase_3_1000000002,True,0.6,0,35.8
+mod: OFFBOARD + 0 s,SIL,motor,TestCase_3_1000000002,True,0.6,0,35.8
+mod: OFFBOARD + 5 s,SIL,motor,TestCase_3_1000000002,True,0.6,0,35.8
+maskesiz,HIL,motor,TestCase_1_2400000000,True,0.8,0,18.8
+sabit 20 s,HIL,motor,TestCase_1_2400000000,True,18.6,0,18.8
+mod: OFFBOARD + 0 s,HIL,motor,TestCase_1_2400000000,True,0.8,0,18.8
+mod: OFFBOARD + 5 s,HIL,motor,TestCase_1_2400000000,True,0.8,0,18.8
+maskesiz,HIL,gps,TestCase_12_2306000011,True,14.4,0,54.2
+sabit 20 s,HIL,gps,TestCase_12_2306000011,True,14.4,0,54.2
+mod: OFFBOARD + 0 s,HIL,gps,TestCase_12_2306000011,True,14.4,0,54.2
+mod: OFFBOARD + 5 s,HIL,gps,TestCase_12_2306000011,True,14.4,0,54.2
+maskesiz,HIL,accelerometer,TestCase_4_2002000003,True,34.6,0,19.8
+sabit 20 s,HIL,accelerometer,TestCase_4_2002000003,True,34.6,0,19.8
+mod: OFFBOARD + 0 s,HIL,accelerometer,TestCase_4_2002000003,True,34.6,0,19.8
+mod: OFFBOARD + 5 s,HIL,accelerometer,TestCase_4_2002000003,True,34.6,0,19.8
+maskesiz,HIL,barometer,TestCase_6_2004000005,True,0.4,0,19.6
+sabit 20 s,HIL,barometer,TestCase_6_2004000005,True,0.4,0,19.6
+mod: OFFBOARD + 0 s,HIL,barometer,TestCase_6_2004000005,True,0.4,0,19.6
+mod: OFFBOARD + 5 s,HIL,barometer,TestCase_6_2004000005,True,0.4,0,19.6
+maskesiz,HIL,gyroscope,TestCase_5_2003000004,True,34.6,0,19.8
+sabit 20 s,HIL,gyroscope,TestCase_5_2003000004,True,34.6,0,19.8
+mod: OFFBOARD + 0 s,HIL,gyroscope,TestCase_5_2003000004,True,34.6,0,19.8
+mod: OFFBOARD + 5 s,HIL,gyroscope,TestCase_5_2003000004,True,34.6,0,19.8
+maskesiz,HIL,magnetometer,TestCase_8_2005000007,True,30.2,0,20.2
+sabit 20 s,HIL,magnetometer,TestCase_8_2005000007,True,30.2,0,20.2
+mod: OFFBOARD + 0 s,HIL,magnetometer,TestCase_8_2005000007,True,30.2,0,20.2
+mod: OFFBOARD + 5 s,HIL,magnetometer,TestCase_8_2005000007,True,30.2,0,20.2
+maskesiz,HIL,motor,TestCase_3_2000000002,True,0.6,0,19.8
+sabit 20 s,HIL,motor,TestCase_3_2000000002,True,0.6,0,19.8
+mod: OFFBOARD + 0 s,HIL,motor,TestCase_3_2000000002,True,0.6,0,19.8
+mod: OFFBOARD + 5 s,HIL,motor,TestCase_3_2000000002,True,0.6,0,19.8
+maskesiz,Real,motor,407_1,True,0.6,0,22.6
+sabit 20 s,Real,motor,407_1,True,0.6,0,22.6
+mod: OFFBOARD + 0 s,Real,motor,407_1,True,0.6,0,22.6
+mod: OFFBOARD + 5 s,Real,motor,407_1,True,0.6,0,22.6
+maskesiz,Real,gps,392_2,True,14.6,0,57.0
+sabit 20 s,Real,gps,392_2,True,14.6,0,57.0
+mod: OFFBOARD + 0 s,Real,gps,392_2,True,14.6,0,57.0
+mod: OFFBOARD + 5 s,Real,gps,392_2,True,14.6,0,57.0
+maskesiz,Real,accelerometer,56_1,True,36.8,0,22.6
+sabit 20 s,Real,accelerometer,56_1,True,36.8,0,22.6
+mod: OFFBOARD + 0 s,Real,accelerometer,56_1,True,36.8,0,22.6
+mod: OFFBOARD + 5 s,Real,accelerometer,56_1,True,36.8,0,22.6
+maskesiz,Real,barometer,71_1,True,0.2,0,22.6
+sabit 20 s,Real,barometer,71_1,True,0.2,0,22.6
+mod: OFFBOARD + 0 s,Real,barometer,71_1,True,0.2,0,22.6
+mod: OFFBOARD + 5 s,Real,barometer,71_1,True,0.2,0,22.6
+maskesiz,Real,gyroscope,66_2,True,39.2,0,22.2
+sabit 20 s,Real,gyroscope,66_2,True,39.2,0,22.2
+mod: OFFBOARD + 0 s,Real,gyroscope,66_2,True,39.2,0,22.2
+mod: OFFBOARD + 5 s,Real,gyroscope,66_2,True,39.2,0,22.2
+maskesiz,Real,magnetometer,86_1,True,7.2,0,22.6
+sabit 20 s,Real,magnetometer,86_1,True,7.2,0,22.6
+mod: OFFBOARD + 0 s,Real,magnetometer,86_1,True,7.2,0,22.6
+mod: OFFBOARD + 5 s,Real,magnetometer,86_1,True,7.2,0,22.6
+maskesiz,Real,motor,12_1,True,0.6,0,22.6
+sabit 20 s,Real,motor,12_1,True,0.6,0,22.6
+mod: OFFBOARD + 0 s,Real,motor,12_1,True,0.6,0,22.6
+mod: OFFBOARD + 5 s,Real,motor,12_1,True,0.6,0,22.6
+maskesiz,SIL,motor,TestCase_2_1300000001,True,0.4,2,71.0
+sabit 20 s,SIL,motor,TestCase_2_1300000001,True,0.4,2,71.0
+mod: OFFBOARD + 0 s,SIL,motor,TestCase_2_1300000001,True,0.4,2,71.0
+mod: OFFBOARD + 5 s,SIL,motor,TestCase_2_1300000001,True,0.4,2,71.0
+maskesiz,SIL,gps,TestCase_9_1006000008,True,30.4,0,36.2
+sabit 20 s,SIL,gps,TestCase_9_1006000008,True,30.4,0,36.2
+mod: OFFBOARD + 0 s,SIL,gps,TestCase_9_1006000008,True,30.4,0,36.2
+mod: OFFBOARD + 5 s,SIL,gps,TestCase_9_1006000008,True,30.4,0,36.2
+maskesiz,SIL,barometer,TestCase_7_1004000006,True,0.4,0,36.2
+sabit 20 s,SIL,barometer,TestCase_7_1004000006,True,0.4,0,36.2
+mod: OFFBOARD + 0 s,SIL,barometer,TestCase_7_1004000006,True,0.4,0,36.2
+mod: OFFBOARD + 5 s,SIL,barometer,TestCase_7_1004000006,True,0.4,0,36.2
+maskesiz,SIL,motor,TestCase_11_1100000010,True,0.0,4,121.0
+sabit 20 s,SIL,motor,TestCase_11_1100000010,True,0.0,4,121.0
+mod: OFFBOARD + 0 s,SIL,motor,TestCase_11_1100000010,True,0.0,4,121.0
+mod: OFFBOARD + 5 s,SIL,motor,TestCase_11_1100000010,True,0.0,4,121.0
+maskesiz,HIL,motor,TestCase_2_2300000001,True,0.4,2,54.8
+sabit 20 s,HIL,motor,TestCase_2_2300000001,True,0.4,2,54.8
+mod: OFFBOARD + 0 s,HIL,motor,TestCase_2_2300000001,True,0.4,2,54.8
+mod: OFFBOARD + 5 s,HIL,motor,TestCase_2_2300000001,True,0.4,2,54.8
+maskesiz,HIL,gps,TestCase_9_2006000008,True,30.2,0,19.8
+sabit 20 s,HIL,gps,TestCase_9_2006000008,True,30.2,0,19.8
+mod: OFFBOARD + 0 s,HIL,gps,TestCase_9_2006000008,True,30.2,0,19.8
+mod: OFFBOARD + 5 s,HIL,gps,TestCase_9_2006000008,True,30.2,0,19.8
+maskesiz,HIL,barometer,TestCase_7_2004000006,True,0.4,0,20.2
+sabit 20 s,HIL,barometer,TestCase_7_2004000006,True,0.4,0,20.2
+mod: OFFBOARD + 0 s,HIL,barometer,TestCase_7_2004000006,True,0.4,0,20.2
+mod: OFFBOARD + 5 s,HIL,barometer,TestCase_7_2004000006,True,0.4,0,20.2
+maskesiz,HIL,motor,TestCase_11_2100000010,True,0.0,5,104.8
+sabit 20 s,HIL,motor,TestCase_11_2100000010,True,0.0,5,104.8
+mod: OFFBOARD + 0 s,HIL,motor,TestCase_11_2100000010,True,0.0,5,104.8
+mod: OFFBOARD + 5 s,HIL,motor,TestCase_11_2100000010,True,0.0,5,104.8
+maskesiz,Real,motor,327_2,True,0.4,7,57.2
+sabit 20 s,Real,motor,327_2,True,0.4,5,57.2
+mod: OFFBOARD + 0 s,Real,motor,327_2,True,0.4,7,57.2
+mod: OFFBOARD + 5 s,Real,motor,327_2,True,0.4,7,57.2
+maskesiz,Real,gps,97_3,True,40.2,0,22.2
+sabit 20 s,Real,gps,97_3,True,40.2,0,22.2
+mod: OFFBOARD + 0 s,Real,gps,97_3,True,40.2,0,22.2
+mod: OFFBOARD + 5 s,Real,gps,97_3,True,40.2,0,22.2
+maskesiz,Real,barometer,76_2,True,0.4,0,22.2
+sabit 20 s,Real,barometer,76_2,True,0.4,0,22.2
+mod: OFFBOARD + 0 s,Real,barometer,76_2,True,0.4,0,22.2
+mod: OFFBOARD + 5 s,Real,barometer,76_2,True,0.4,0,22.2
+maskesiz,Real,motor,112_1,True,0.4,8,107.4
+sabit 20 s,Real,motor,112_1,True,0.4,8,107.4
+mod: OFFBOARD + 0 s,Real,motor,112_1,True,0.4,8,107.4
+mod: OFFBOARD + 5 s,Real,motor,112_1,True,0.4,8,107.4
+maskesiz,SIL,motor,TestCase_10_1200000009,True,19.2,0,36.2
+sabit 20 s,SIL,motor,TestCase_10_1200000009,True,19.2,0,36.2
+mod: OFFBOARD + 0 s,SIL,motor,TestCase_10_1200000009,True,19.2,0,36.2
+mod: OFFBOARD + 5 s,SIL,motor,TestCase_10_1200000009,True,19.2,0,36.2
+maskesiz,HIL,motor,TestCase_10_2200000009,True,19.0,1,19.4
+sabit 20 s,HIL,motor,TestCase_10_2200000009,True,19.0,0,19.4
+mod: OFFBOARD + 0 s,HIL,motor,TestCase_10_2200000009,True,19.0,1,19.4
+mod: OFFBOARD + 5 s,HIL,motor,TestCase_10_2200000009,True,19.0,1,19.4
+maskesiz,Real,motor,247_1,True,10.4,1,23.0
+sabit 20 s,Real,motor,247_1,True,10.4,0,23.0
+mod: OFFBOARD + 0 s,Real,motor,247_1,True,10.4,1,23.0
+mod: OFFBOARD + 5 s,Real,motor,247_1,True,10.4,1,23.0
